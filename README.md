@@ -57,6 +57,16 @@ visit-counter:1.0.0   7c666a6824e6        107MB         25.1MB
 
 ![Docker images](screenshots/docker-images.png)
 
+## GitHub Container Registry
+
+Docker сликата ја објавив на GitHub Container Registry (GHCR) со ознака за верзија `1.0.0`.
+
+За преземање на сликата и нејзино локално користење, извршете ја следната команда:
+
+```bash
+docker pull ghcr.io/nikolovanela/visit-counter:1.0.0
+```
+
 ## Docker Compose
 
 Во `compose.yaml` ги дефинирав двата сервиси што ѝ се потребни на апликацијата:
