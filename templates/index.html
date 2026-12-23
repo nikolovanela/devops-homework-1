@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="mk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Visit Counter</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            font-family: system-ui, sans-serif;
+            background: #f3f4f6;
+            color: #1f2937;
+        }
+        main {
+            padding: 2.5rem 4rem;
+            text-align: center;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgb(0 0 0 / 10%);
+        }
+        h1 { margin: 0; font-size: 1.25rem; }
+        .count { margin: 1rem 0; font-size: 4rem; font-weight: 700; color: #2563eb; }
+        p { margin: 0; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Број на посети</h1>
+        <p class="count">{{ visits }}</p>
+        <p>Flask + Redis + Docker Compose</p>
+    </main>
+</body>
+</html>
